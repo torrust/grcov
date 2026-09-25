@@ -40,7 +40,7 @@
         "archiver": "^5.3.1",
         "fast-glob": "^3.2.12",
         "js-yaml": "^4.1.0",
-        "npm-check-updates": "^16.10.12",
+        "npm-check-updates": "^23.1.0",
         "string-argv": "^0.3.2"
     },
     "devDependencies": {
